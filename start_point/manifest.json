@@ -1,9 +1,9 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clang_assert:7515919@sha256:bcb73b6edade9b016f8b2ed3334ce8f55d7e9ef082ce98ae7519fb4ddec0907f",
-  "display_name": "C (clang 23.1.7), assert",
+  "image_name": "ghcr.io/cyber-dojo-languages/clang_assert:820229b@sha256:9b97e4c54db9877432a6f51336c1f3d0c408b0376818c6075d3db2413f5568cf",
+  "display_name": "C (clang 23.1.8), assert",
   "language": [
     "C (clang)",
-    "23.1.7"
+    "23.1.8"
   ],
   "test_framework": [
     "assert",
